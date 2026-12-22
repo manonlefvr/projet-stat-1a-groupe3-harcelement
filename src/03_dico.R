@@ -14,6 +14,6 @@ dico_raw <- aws.s3::s3read_using(
   opts = list("region" = "")
 )
 
-# dico_simplifie <- dico_raw %>% 
-#   select(c("NAME","VARLABEL")) %>% 
-#   unique()
+dico_simplifie <- dico_raw %>%
+  select(c("NAME","VARLABEL")) %>%
+  unique()
