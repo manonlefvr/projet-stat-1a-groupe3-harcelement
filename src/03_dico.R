@@ -17,3 +17,7 @@ dico_raw <- aws.s3::s3read_using(
 dico_simplifie <- dico_raw %>%
   select(c("NAME","VARLABEL")) %>%
   unique()
+
+# Nettoyage
+rm(bucket_name,file_path)
+gc()
