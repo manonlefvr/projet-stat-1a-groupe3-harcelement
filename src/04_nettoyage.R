@@ -12,14 +12,3 @@ pisa_fr_raw <- pisa_ocde_raw %>%
 
 # Nettoyage
 gc()
-
-# Renommage des variables [appliqué qu'à la bdd FRANCE]
-# Objectif : meilleure lisibilité
-pisa_fr <- pisa_fr_raw %>% 
-  mutate(
-    sexe = case_when(
-      ST004D01T == 1 ~ "F",
-      ST004D01T == 2 ~ "H",
-      TRUE ~ "O"
-    )
-  )
