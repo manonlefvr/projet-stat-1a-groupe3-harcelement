@@ -11,4 +11,5 @@ pisa_fr_raw <- pisa_ocde_raw %>%
   )
 
 # Nettoyage
+rm(pisa_raw)
 gc()
