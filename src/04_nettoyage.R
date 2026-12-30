@@ -375,24 +375,7 @@ var_utiles <- c(
   var_student,
   var_wellbeing
 )
-
-rm(var_bullying,
-   var_covid,
-   var_digital,
-   var_expectations,
-   var_family_background,
-   var_general,
-   var_inequalities,
-   var_migration,
-   var_safety,
-   var_school,
-   var_school_life,
-   var_socio_emotional,
-   var_student,
-   var_wellbeing)
-
 gc()
-
 
 ##### Renommage des variables [appliqué qu'à la bdd FRANCE] ##### 
 # Objectif : meilleure lisibilité
