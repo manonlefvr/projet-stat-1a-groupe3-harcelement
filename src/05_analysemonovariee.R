@@ -17,7 +17,7 @@ pisa_fr %>%
   # 310 NA
   filter(!is.na(BULLIED)) %>% 
   ggplot2::ggplot(aes(x = "", y = BULLIED)) + 
-  geom_boxplot(fill = "orange", color = "black", alpha = 0.7, width = 0.4) + 
+  geom_boxplot(fill = "cyan3", color = "black", alpha = 0.7, width = 0.4) + 
   labs(
     title = "Distribution de l'indice d'exposition au harcèlement",
     x = NULL,
@@ -53,8 +53,28 @@ pisa_fr %>%
   )
 
 
+##### Variable FEELSAFE #####
+summary(pisa_fr$FEELSAFE)
 
-# Variable FEELSAFE
+# Boxplot
+pisa_fr %>% 
+  filter(!is.na(FEELSAFE)) %>% 
+  ggplot2::ggplot(aes(x = "", y = FEELSAFE)) + 
+  geom_boxplot(fill = "purple2", color = "black", alpha = 0.7, width = 0.4) + 
+  labs(
+    title = "Distribution de l'indice de sentiment de sécurité à l'école",
+    x = NULL,
+    y = "Indice de sentiment de sécurité à l'école (FEELSAFE)",
+    caption = "Source : OCDE, PISA 2022. Périmètre : France"
+  ) + 
+  theme(
+    plot.title = element_text(size = 10,
+                              hjust = 0.5,
+                              face = "bold"),
+    plot.caption = element_text(hjust = 0,
+                                face = "italic")
+  )
+
 # Variable SCHRISK
 
 # Nettoyage
